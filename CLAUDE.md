@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-HubStyle is a Next.js 16 application using React 19, TypeScript, and Tailwind CSS v4. It's a modern web application with a focus on styling and component architecture.
+HookHub is a Next.js 16 application using React 19, TypeScript, and Tailwind CSS v4. It's a site for discovering and browsing cool open-source Claude Code hooks, curated from community GitHub repositories.
 
 ## Commands
 

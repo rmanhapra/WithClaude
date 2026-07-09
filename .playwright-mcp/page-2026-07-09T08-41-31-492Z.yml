@@ -1,0 +1,85 @@
+- generic [active] [ref=e1]:
+  - main [ref=e3]:
+    - generic [ref=e4]:
+      - heading "HookHub" [level=1] [ref=e5]
+      - paragraph [ref=e6]: Discover cool open-source Claude Code hooks, curated from the community.
+    - generic [ref=e7]:
+      - generic [ref=e8]:
+        - generic [ref=e9]:
+          - img "ryanlewis avatar" [ref=e10]
+          - generic [ref=e11]: Claude Format Hook
+          - generic [ref=e12]:
+            - img [ref=e13]
+            - text: "4"
+        - generic [ref=e16]: Formatting
+        - paragraph [ref=e17]: Auto-format code when Claude Code edits files. Supports JavaScript/TypeScript, Python, Go, Kotlin, and Markdown with popular formatters like Biome, Ruff, and Prettier.
+        - link "ryanlewis/claude-format-hook" [ref=e18] [cursor=pointer]:
+          - /url: https://github.com/ryanlewis/claude-format-hook
+          - img [ref=e19]
+          - text: ryanlewis/claude-format-hook
+      - generic [ref=e21]:
+        - generic [ref=e22]:
+          - img "0xkaz avatar" [ref=e23]
+          - generic [ref=e24]: Claude Auto-Commit
+          - generic [ref=e25]:
+            - img [ref=e26]
+            - text: "56"
+        - generic [ref=e29]: Git Automation
+        - paragraph [ref=e30]: AI-powered Git commit message generator using Claude Code SDK. Intelligently analyzes code changes and generates contextual commit messages with multi-language support and advanced features.
+        - link "0xkaz/claude-auto-commit" [ref=e31] [cursor=pointer]:
+          - /url: https://github.com/0xkaz/claude-auto-commit
+          - img [ref=e32]
+          - text: 0xkaz/claude-auto-commit
+      - generic [ref=e34]:
+        - generic [ref=e35]:
+          - img "pascalporedda avatar" [ref=e36]
+          - generic [ref=e37]: Claude Code Sound Notifications
+          - generic [ref=e38]:
+            - img [ref=e39]
+            - text: "83"
+        - generic [ref=e42]: Notifications
+        - paragraph [ref=e43]: A first attempt of gathering awesome Claude Code hooks in one place, so we can all benefit. Please feel free to open an issue or a PR and add your own gusto.
+        - link "pascalporedda/awesome-claude-code" [ref=e44] [cursor=pointer]:
+          - /url: https://github.com/pascalporedda/awesome-claude-code
+          - img [ref=e45]
+          - text: pascalporedda/awesome-claude-code
+      - generic [ref=e47]:
+        - generic [ref=e48]:
+          - img "decider avatar" [ref=e49]
+          - generic [ref=e50]: Claude Hooks
+          - generic [ref=e51]:
+            - img [ref=e52]
+            - text: "74"
+        - generic [ref=e55]: Security & Validation
+        - paragraph [ref=e56]: Comprehensive hooks for Claude Code to enforce clean code practices and automate workflows
+        - link "decider/claude-hooks" [ref=e57] [cursor=pointer]:
+          - /url: https://github.com/decider/claude-hooks
+          - img [ref=e58]
+          - text: decider/claude-hooks
+      - generic [ref=e60]:
+        - generic [ref=e61]:
+          - img "CodyLunders avatar" [ref=e62]
+          - generic [ref=e63]: Claude Code Hooks Library
+          - generic [ref=e64]:
+            - img [ref=e65]
+            - text: "2"
+        - generic [ref=e68]: Testing
+        - paragraph [ref=e69]: 60+ plug-and-play Claude Code hooks for security, quality, git, productivity, logging, and notifications. By RuneForge AI.
+        - link "CodyLunders/claude-code-hooks-library" [ref=e70] [cursor=pointer]:
+          - /url: https://github.com/CodyLunders/claude-code-hooks-library
+          - img [ref=e71]
+          - text: CodyLunders/claude-code-hooks-library
+      - generic [ref=e73]:
+        - generic [ref=e74]:
+          - img "disler avatar" [ref=e75]
+          - generic [ref=e76]: Claude Code Hooks Mastery
+          - generic [ref=e77]:
+            - img [ref=e78]
+            - text: 3,820
+        - generic [ref=e81]: Logging & Observability
+        - paragraph [ref=e82]: Master Claude Code Hooks
+        - link "disler/claude-code-hooks-mastery" [ref=e83] [cursor=pointer]:
+          - /url: https://github.com/disler/claude-code-hooks-mastery
+          - img [ref=e84]
+          - text: disler/claude-code-hooks-mastery
+  - alert [ref=e86]
